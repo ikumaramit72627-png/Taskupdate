@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Text</title>
+</head>
+<body>
+
+    <h1>Change the Text Below</h1>
+    <p id="message">Waiting for your text...</p>
+    <input type="text" id="userInput">
+    <button id="btn">Update Text</button>
+
+    <script>
+        const button = document.getElementById('btn');
+
+        button.addEventListener('click', function() {
+            const input = document.getElementById('userInput');
+            const paragraph = document.getElementById('message');
+            paragraph.innerText = input.value;
+        });
+    </script>
+
+</body>
+</html>
